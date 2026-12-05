@@ -4,7 +4,7 @@
 
 This is the setup I use to turn recordings of me talking into finished vertical Shorts with Claude. It finds the moments worth making, writes the headline, cuts, adds captions and motion graphics, levels the sound, checks the result, and keeps every note I give so I never give it twice. You stay the person who says yes or no.
 
-Three Shorts made with this kit, each in a different look. Click one to watch it on YouTube.
+Three Shorts made with this kit. Click one to watch it on YouTube.
 
 | [![Alex Hormozi's Starving Crowd](https://img.youtube.com/vi/lKPVNohEWQk/hqdefault.jpg)](https://youtu.be/lKPVNohEWQk) | [![Fable 5.2 without burning tokens](https://img.youtube.com/vi/pMkAiwZOlJQ/hqdefault.jpg)](https://youtu.be/pMkAiwZOlJQ) | [![A Claude prompt to plan tomorrow](https://img.youtube.com/vi/jm0YvuII_LA/hqdefault.jpg)](https://youtu.be/jm0YvuII_LA) |
 |:-:|:-:|:-:|
