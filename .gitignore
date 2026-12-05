@@ -1,0 +1,23 @@
+study/
+renders/
+.venv/
+engines/hyperframes/src/
+engines/hyperframes/work/
+engines/herk-edit-kit/
+node_modules/
+engines/remotion/out/
+.env
+*.mp4
+*.mov
+*.wav
+.DS_Store
+# Your own files: the kit never tracks or overwrites these
+styles/*
+!styles/.keep
+BRAND.md
+MY-RULES.md
+KIT-INSTALLED.md
+clip-ideas/
+recordings-ledger.md
+Videos/
+clips/

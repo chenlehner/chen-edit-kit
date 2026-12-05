@@ -1,0 +1,21 @@
+{
+ "headline": ["Sold out by noon?", "Put a sign on the tray."],
+ "visual": "bakery-shelf",
+ "exampleLabel": "Example recreated for this video",
+ "keyWords": ["sign", "empty", "tomorrow", "tomorrow's"],
+ "face": {"x": 540, "zoom": 1.5, "y": 270},
+ "theme": "default",
+ "assets": "assets",
+ "beats": [
+  {"at": "when a tray", "fallback": 4.3, "cut": "in"},
+  {"at": "sells out", "fallback": 4.9, "name": "sellsOut"},
+  {"at": "empty", "fallback": 6.4, "name": "empty"},
+  {"at": "small sign", "fallback": 7.4, "name": "sign"},
+  {"at": "back tomorrow", "fallback": 9.35, "name": "backTomorrow"},
+  {"at": "so i asked", "fallback": 11.0, "cut": "out"},
+  {"at": "they said", "fallback": 13.6, "cut": "in", "name": "regulars"},
+  {"at": "when to come back", "fallback": 14.9, "name": "clock"},
+  {"at": "an empty tray", "fallback": 16.0, "name": "signFades"},
+  {"at": "a sign sells", "nth": 1, "fallback": 17.6, "cut": "out"}
+ ]
+}

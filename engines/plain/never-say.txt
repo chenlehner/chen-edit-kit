@@ -1,0 +1,1 @@
+# Words and names that must never be heard or shown in a finished Short: one per line, capitals do not matter, and lines starting with # are notes. This file starts empty on purpose.

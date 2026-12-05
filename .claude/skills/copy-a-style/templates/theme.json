@@ -1,0 +1,10 @@
+{
+  "name": "style-name",
+  "colors": { "background": "#000000", "text": "#ffffff", "accent": "#000000", "punch": "#000000" },
+  "fonts": { "headline": "Font Name", "body": "Font Name" },
+  "headline": { "size": 80, "case": "sentence", "weight": 700 },
+  "captions": { "position": "bottom-strip", "wordsPerCaption": 3, "case": "sentence", "highlightColor": "#000000", "box": true },
+  "pacing": { "cutsPer10s": 2.5, "wordsPerSecond": 3.0 },
+  "faceWindow": { "width": 790, "height": 680, "radius": 28 },
+  "notes": "Font swaps, what the fields can't hold, and what was corrected by eye."
+}

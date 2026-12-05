@@ -1,0 +1,10 @@
+{
+  "name": "default",
+  "colors": {"background": "#F3E9D8", "text": "#2B211A", "accent": "#B5521F", "punch": "#F2A541"},
+  "fonts": {"headline": "Avenir Next Condensed", "body": "Avenir Next Condensed"},
+  "headline": {"size": 76, "case": "sentence", "weight": 700},
+  "captions": {"position": "bottom-strip", "wordsPerCaption": 3, "case": "sentence", "highlightColor": "#F2A541", "box": true},
+  "pacing": {"cutsPer10s": 2, "wordsPerSecond": 3},
+  "faceWindow": {"width": 790, "height": 660, "radius": 24},
+  "notes": "The look of the HyperFrames bakery example: warm paper background, dark brown type, a rust second headline line and gold key words. Avenir Next Condensed comes with macOS."
+}

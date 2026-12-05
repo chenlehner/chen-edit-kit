@@ -1,0 +1,50 @@
+/* Style tokens: the one source of palette, type and motion for THIS style.
+   Variable names follow the style-library blueprint in Nate Herk's Herk Edit Kit,
+   so library cards can read them. The values match theme.json and DESIGN.md. */
+
+/* Only needed for a free Google font. Remove for a font that comes with the Mac. */
+@import url("https://fonts.googleapis.com/css2?family=Font+Name:wght@400;700&display=swap");
+
+:root {
+  /* palette */
+  --bg: #000000;
+  --fg: #ffffff;
+  --accent: #000000;
+  --punch: #000000;
+  --muted: rgba(255, 255, 255, 0.62);
+
+  /* typography */
+  --font-display: "Font Name", system-ui, sans-serif;
+  --font-body: "Font Name", system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --headline-case: none;          /* uppercase for all caps */
+  --headline-weight: 700;
+
+  --size-display: 96px;
+  --size-headline: 80px;
+  --size-body: 56px;
+  --size-label: 28px;
+
+  /* captions (this kit) */
+  --caption-bg: #000000;
+  --caption-fg: #ffffff;
+  --caption-highlight: #000000;
+  --caption-radius: 20px;
+
+  /* face window (this kit), fitted to the safe-zone stage */
+  --face-w: 790px;
+  --face-h: 680px;
+  --face-radius: 28px;
+  --face-border: 0px solid transparent;
+
+  /* motion */
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-snap: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-in: 0.3s;
+  --dur-out: 0.25s;
+
+  /* spacing and shape */
+  --radius: 20px;
+  --pad: 48px;
+}

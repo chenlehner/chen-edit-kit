@@ -1,0 +1,32 @@
+{
+ "headline": [
+  "MY REVIEWER CALLED EVERYTHING A BLOCKER.",
+  "HERE'S THE ONE NOTE THAT FIXED IT."
+ ],
+ "keep": [
+  ["talk", 12.4, 19.8],
+  ["talk", 31.0, 44.6],
+  ["talk", 70.2, 81.5]
+ ],
+ "crop": {"talk": "full"},
+ "cam_crop": [320, 60, 1280, 720],
+ "cam_size": [576, 324],
+ "chips": [
+  {"text": "THE PROBLEM", "at": 0},
+  {"text": "THE FIX: SPLIT BLOCKERS FROM MINOR", "phrase": "So I asked"}
+ ],
+ "cards": [
+  {"png": "report-before.png", "at": 0},
+  {"png": "report-after.png", "phrase": "So I asked"}
+ ],
+ "headline_y": 320,
+ "chip_y": 480,
+ "card_y": 560,
+ "cam_y": 950,
+ "caption_y": 1300,
+ "cap_words": 3,
+ "cap_merge_singles": true,
+ "cap_hold": 0.8,
+ "cap_stroke": 5,
+ "caption_fix": {}
+}

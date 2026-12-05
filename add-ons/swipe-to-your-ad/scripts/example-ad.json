@@ -1,0 +1,19 @@
+{
+ "name": "Too Expensive - Captions",
+ "footage_dir": "../footage",
+ "music": null,
+ "font": "/System/Library/Fonts/Supplemental/Futura.ttc",
+ "offer_color": [20, 90, 160],
+ "defaults": {"city": "Portland", "business": "Northside Bike Tune-Up", "price": "$49", "offer": "New customers only."},
+ "header": null,
+ "shots": [
+  ["wheel-spin.mp4", 0.0, 2.6, "big", "A bike tune-up in {city}? Way too expensive."],
+  ["truing.mp4", 1.0, 2.3, "big", "Yes, we true both wheels."],
+  ["derailleur.mp4", 0.5, 2.3, "big", "Yes, we adjust brakes and gears."],
+  ["chain-check.mp4", 2.0, 2.2, "big", "Yes, we check the chain for wear."],
+  ["stand.mp4", 4.0, 1.6, "big", "But it's too expensive...", {"dip": true}],
+  ["shop.jpg", 0, 3.0, "offer", "The full service isn't cheap...|Your first tune-up is {price}.|{business} - {city}"],
+  ["shop.jpg", 0, 2.2, "offer", "{offer}|First tune-up {price}.|{business} - {city}"]
+ ],
+ "xpos": {}
+}

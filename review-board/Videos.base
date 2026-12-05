@@ -1,0 +1,90 @@
+filters:
+  and:
+    - file.ext == "md"
+    - type != null
+    - status != null
+    - '!file.path.contains("_templates/")'
+formulas:
+  stage: if(status == "your-turn", "1 Your turn", if(status == "our-turn", "2 Our turn", if(status == "approved", "2 Approved, our turn", if(status == "on-hold", "3 On hold", if(status == "idea", "4 Idea", if(status == "live", "5 Live", if(status == "killed", "6 Killed", "? " + status)))))))
+properties:
+  formula.stage:
+    displayName: Stage
+  file.name:
+    displayName: Video
+  check:
+    displayName: What's needed
+views:
+  - type: kanban
+    name: Kanban
+    groupBy:
+      property: status
+      direction: ASC
+    groupOrder:
+      - your-turn
+      - approved
+      - our-turn
+      - on-hold
+      - idea
+      - live
+      - killed
+    order:
+      - file.name
+      - check
+      - client
+    image: note.cover
+    imageFit: cover
+    imageAspectRatio: 0.6
+  - type: cards
+    name: Review queue
+    filters:
+      and:
+        - status == "your-turn"
+    groupBy:
+      property: client
+      direction: ASC
+    order:
+      - file.name
+      - status
+      - check
+      - client
+      - type
+      - length
+      - date
+    image: note.cover
+    imageFit: contain
+    imageAspectRatio: 1.4
+  - type: table
+    name: Ideas
+    filters:
+      and:
+        - status == "idea"
+    groupBy:
+      property: client
+      direction: ASC
+    order:
+      - file.name
+      - type
+      - date
+  - type: table
+    name: Live
+    filters:
+      and:
+        - status == "live"
+    order:
+      - file.name
+      - client
+      - type
+      - youtube
+      - date
+  - type: table
+    name: Everything
+    order:
+      - file.name
+      - client
+      - type
+      - format
+      - formula.stage
+      - length
+      - versions
+      - date
+      - check

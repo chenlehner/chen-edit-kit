@@ -1,0 +1,26 @@
+{
+  "_about": "Safe zones for 1080x1920 vertical video, one master for YouTube Shorts, Instagram Reels and TikTok. Pixel coordinates on the 1080x1920 frame, origin top-left. Source and reasoning: SAFE-ZONES.md in this folder. Measured November 2026.",
+  "frame": [1080, 1920],
+  "profiles": {
+    "organic": {
+      "_about": "Default for organic Shorts, Reels and TikToks. Text lives inside 'text' and left of the right rail. The bands below say where each kind of element goes; they are drawn on the overlay and the sheet and are not checked. The stage and the captions are centred on x 540. The stage band is a 790 px face window or picture (x 145-935); readable text inside it still stays left of x 880 from y 700 down.",
+      "text": {"x0": 90, "x1": 990, "y0": 290, "y1": 1420},
+      "right_rail": {"x0": 880, "y0": 700, "y1": 1420},
+      "bands": {
+        "headline": {"x0": 90, "x1": 990, "y0": 300, "y1": 560},
+        "stage": {"x0": 145, "x1": 935, "y0": 560, "y1": 1240},
+        "captions": {"x0": 200, "x1": 880, "y0": 1120, "y1": 1400}
+      }
+    },
+    "ads": {
+      "_about": "Paid placements (YouTube vertical ads, Meta Reels ads). Google's own 1080x1920 ad safe zone: 288 top, 672 bottom, 48 left, 192 right; widened on the left for the phone side crop.",
+      "text": {"x0": 90, "x1": 888, "y0": 290, "y1": 1248},
+      "right_rail": null,
+      "bands": {
+        "headline": {"x0": 90, "x1": 888, "y0": 300, "y1": 540},
+        "stage": {"x0": 90, "x1": 888, "y0": 540, "y1": 1060},
+        "captions": {"x0": 90, "x1": 888, "y0": 1060, "y1": 1240}
+      }
+    }
+  }
+}

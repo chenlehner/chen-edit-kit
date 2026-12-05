@@ -1,0 +1,8 @@
+{
+ "source": "src/recording.mp4",
+ "camera_crop": [1316, 740, 604, 340],
+ "silence_db": -38,
+ "silence_seconds": 0.3,
+ "mic_left_minus_right": false,
+ "noise_reduction": true
+}

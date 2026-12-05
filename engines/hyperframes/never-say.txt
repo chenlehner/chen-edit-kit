@@ -1,0 +1,6 @@
+# Words and names that must never be heard or shown in a finished Short.
+# One word or phrase per line. Capitals do not matter. Lines starting with # are notes.
+# Put in client names, people's names, product names and private numbers, plus the ways
+# a transcript might misspell them (for example both spellings of a name).
+# verify.py searches the sound and the on-screen text of every final for each line.
+# This file starts empty on purpose: add your own lines below.

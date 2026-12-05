@@ -1,0 +1,22 @@
+{
+  "name": "chen-edit-kit-remotion-engine",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A Remotion engine for vertical talking-head Shorts, built from the same inputs as the HyperFrames engine.",
+  "license": "UNLICENSED",
+  "scripts": {
+    "studio": "remotion studio",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "@remotion/media": "4.0.547",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "typescript": "5.8.3"
+  }
+}
