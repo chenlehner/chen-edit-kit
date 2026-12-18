@@ -1,5 +1,7 @@
 # Chen Edit Kit: edit your Shorts with Claude
 
+> **Get the setup steps on one page:** [chenlehner.com/edit-kit](https://chenlehner.com/edit-kit?utm_source=github&utm_medium=edit-kit&utm_campaign=edit-kit). Free, and you'll get my notes as I keep building the kit.
+
 *From Chen Lehner · chenlehner.com*
 
 This is the setup I use to turn recordings of me talking into finished vertical Shorts with Claude. It finds the moments worth making, writes the headline, cuts, adds captions and motion graphics, levels the sound, checks the result, and keeps every note I give so I never give it twice. You stay the person who says yes or no.
